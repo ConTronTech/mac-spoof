@@ -1,0 +1,22 @@
+# Build outputs
+spoof/
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# IDE
+.vs/
+.vscode/
+*.vcxproj*
+*.sln
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Logs
+*.log
